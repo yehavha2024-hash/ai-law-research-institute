@@ -57,7 +57,8 @@ button{font:inherit}
 .site-footer{padding:32px 0 34px;background:#fff;border-top:1px solid rgba(255,255,255,.09);color:#111111;font-family:Pretendard,"Noto Sans KR","Apple SD Gothic Neo",system-ui,-apple-system,sans-serif;text-align:center}
 .footer-inner{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:0;text-align:center}
 .footer-inner>div:first-child{width:100%;padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid rgba(255,255,255,.09)}
-.footer-inner strong{display:block;color:#d7e1ea;font-size:13px;font-weight:600;line-height:1.5;letter-spacing:0}
+.footer-inner>div:first-child>strong{display:block;color:var(--ink);font-size:13px;font-weight:600;line-height:1.5;letter-spacing:0}
+.footer-meta strong{display:inline;color:inherit;font-weight:700}
 .footer-inner>div:first-child p{margin:3px 0 0;color:#111111;font-size:11px;line-height:1.7;letter-spacing:0}
 .footer-meta{width:100%;max-width:920px;text-align:center;color:#111111;}
 .footer-meta p{margin:0;color:#111111;font-size:12px;line-height:1.7;letter-spacing:0}
